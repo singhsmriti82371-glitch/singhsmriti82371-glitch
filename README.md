@@ -17,4 +17,5 @@ Building practical AI, safety, accessibility, and full-stack web applications.
 > *All live apps run on Render's Free tier — first load after inactivity may take ~30–60s to wake up.*
 
 ## Languages & Skills
-`JavaScript` · `HTML` · `CSS` · `Python` · `C` · `Java` · `AI Prompt Engineering` · `MySQL` · `PHP`
+- **Coding Languages:** `JavaScript` · `HTML` · `CSS` · `Python` · `C` · `Java` · `AI Prompt Engineering` · `MySQL` · `PHP`
+- **Other Skills & Hardware:** `DSA & OOP` · `Machine Learning` · `AI Agents` · `OpenCV` · `MediaPipe` · `Arduino` · `Raspberry Pi` · `ESP32-CAM` · `IoT` · `Debate` · `Sports`
