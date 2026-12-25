@@ -2,7 +2,7 @@
 
 Building practical AI, safety, accessibility, and full-stack web applications.
 
-**Portfolio:** [smriti-portfolio.onrender.com](https://smriti-portfolio.onrender.com) · **Projects & Hackathons:** [School Achievements](https://smriti-portfolio.onrender.com/#school) · [Certificates](https://smriti-portfolio.onrender.com/#certificates)
+**Portfolio:** [smriti-portfolio.onrender.com](https://smriti-portfolio.onrender.com) · [School Achievements](https://smriti-portfolio.onrender.com/#school) · [Certificates](https://smriti-portfolio.onrender.com/#certificates)
 
 ## Live Deployed Projects
 
@@ -16,5 +16,5 @@ Building practical AI, safety, accessibility, and full-stack web applications.
 
 > *All live apps run on Render's Free tier — first load after inactivity may take ~30–60s to wake up.*
 
-## Tech Stack
-`Python` · `FastAPI` · `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `SQLite` · `OpenCV` · `MediaPipe` · `Render`
+## Languages & Skills
+`JavaScript` · `HTML` · `CSS` · `Python` · `C` · `Java` · `AI Prompt Engineering` · `MySQL` · `PHP`
