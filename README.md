@@ -18,4 +18,4 @@ Building practical AI, safety, accessibility, and full-stack web applications.
 
 ## Languages & Skills
 - **Coding Languages:** `JavaScript` · `HTML` · `CSS` · `Python` · `C` · `Java` · `AI Prompt Engineering` · `MySQL` · `PHP`
-- **Other Skills & Hardware:** `DSA & OOP` · `Machine Learning` · `AI Agents` · `OpenCV` · `MediaPipe` · `Arduino` · `Raspberry Pi` · `ESP32-CAM` · `IoT` · `Debate` · `Sports`
+- **Other Skills & Hardware:** `DSA & OOP` · `Arduino` · `Raspberry Pi` · `ESP32-CAM` · `IoT` · `Debate` · `Sports`
